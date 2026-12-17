@@ -6,10 +6,8 @@ Code for the 7PAM2002 Machine Learning and Neural Networks individual assignment
 
 | File | Purpose |
 |------|---------|
-| `25041603_chatgpt.ipynb` | ChatGPT-built classifier pipeline |
-| `25041603_claude.ipynb` | Claude-built classifier pipeline |
-| `MLNN_assignment_data_2026A.xlsx` | The dataset |
-| `requirements.txt` | Python dependencies |
+| `kalkin_chatgpt.ipynb` | ChatGPT-built classifier pipeline |
+| `Kalkin_claude.ipynb` | Claude-built classifier pipeline |
 
 ## What the code does
 
