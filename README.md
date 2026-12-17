@@ -6,7 +6,7 @@ Code for the 7PAM2002 Machine Learning and Neural Networks individual assignment
 
 | File | Purpose |
 |------|---------|
-| `kalkin_chatgpt.ipynb` | ChatGPT-built classifier pipeline |
+| `kalkin_Chatgpt.ipynb` | ChatGPT-built classifier pipeline |
 | `Kalkin_claude.ipynb` | Claude-built classifier pipeline |
 
 ## What the code does
